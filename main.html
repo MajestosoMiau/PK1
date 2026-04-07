@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pixel Kingdom Slots - Prototype</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <!-- Header -->
+        <div class="game-header">
+            <h1>⚔️ PIXEL KINGDOM SLOTS ⚔️</h1>
+            <div class="player-stats">
+                <div class="stat-card">
+                    <span class="stat-label">💰 BALANCE</span>
+                    <span class="stat-value" id="balance">1000</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-label">🎲 CURRENT BET</span>
+                    <span class="stat-value" id="bet">10</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-label">📊 RTP</span>
+                    <span class="stat-value" id="rtp">0</span>
+                    <span class="stat-unit">%</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slot Machine Grid -->
+        <div class="slot-machine">
+            <!-- Payline indicators -->
+            <div class="payline-indicator top-line"></div>
+            <div class="payline-indicator middle-line"></div>
+            <div class="payline-indicator bottom-line"></div>
+            
+            <!-- 3 Rows x 6 Columns -->
+            <div class="reels-container">
+                <div class="reel" id="reel0">
+                    <div class="symbol">9</div>
+                    <div class="symbol">9</div>
+                    <div class="symbol">9</div>
+                </div>
+                <div class="reel" id="reel1">
+                    <div class="symbol">9</div>
+                    <div class="symbol">9</div>
+                    <div class="symbol">9</div>
+                </div>
+                <div class="reel" id="reel2">
+                    <div class="symbol">9</div>
+                    <div class="symbol">9</div>
+                    <div class="symbol">9</div>
+                </div>
+                <div class="reel" id="reel3">
+                    <div class="symbol">9</div>
+                    <div class="symbol">9</div>
+                    <div class="symbol">9</div>
+                </div>
+                <div class="reel" id="reel4">
+                    <div class="symbol">9</div>
+                    <div class="symbol">9</div>
+                    <div class="symbol">9</div>
+                </div>
+                <div class="reel" id="reel5">
+                    <div class="symbol">9</div>
+                    <div class="symbol">9</div>
+                    <div class="symbol">9</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Controls -->
+        <div class="game-controls">
+            <div class="bet-controls">
+                <button id="decreaseBet" class="control-btn">-</button>
+                <div class="bet-display">
+                    <span class="label">BET</span>
+                    <span id="betAmount">10</span>
+                </div>
+                <button id="increaseBet" class="control-btn">+</button>
+            </div>
+            
+            <button id="spinBtn" class="spin-btn">
+                <span class="spin-text">🎰 SPIN 🎰</span>
+            </button>
+            
+            <button id="infoBtn" class="info-btn">
+                <span class="info-icon">ℹ️</span>
+                <span class="info-text">PAYTABLE</span>
+            </button>
+        </div>
+
+        <!-- Message Area -->
+        <div class="message-area" id="message">
+            ⚔️ Welcome to Pixel Kingdom! Press SPIN to begin your adventure! ⚔️
+        </div>
+
+        <!-- Bonus Feature Display -->
+        <div class="bonus-display" id="bonusDisplay" style="display: none;">
+            <div class="bonus-content">
+                <h2>✨ BONUS ROUND! ✨</h2>
+                <p id="bonusMessage">Free Spins Activated!</p>
+                <div class="bonus-counter">Free Spins Left: <span id="freeSpinsLeft">0</span></div>
+            </div>
+        </div>
+
+        <!-- Paytable Modal -->
+        <div id="paytableModal" class="modal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2>📜 PIXEL KINGDOM PAYTABLE 📜</h2>
+                    <span class="close-btn">&times;</span>
+                </div>
+                <div class="modal-body">
+                    <div class="paytable-section">
+                        <h3>Base Symbols (3+ in a row from left)</h3>
+                        <div class="paytable-grid" id="paytableGrid"></div>
+                    </div>
+                    <div class="paytable-section">
+                        <h3>⚡ Bonus Rules ⚡</h3>
+                        <ul>
+                            <li>🎯 <strong>SCATTER (⭐):</strong> 3+ anywhere = 10 Free Spins!</li>
+                            <li>🎯 <strong>WILD (👑):</strong> Substitutes for all except Scatter</li>
+                            <li>🎯 <strong>Free Spins:</strong> All wins multiplied by 2x</li>
+                            <li>🎯 <strong>Lines:</strong> 3 horizontal paylines (Top, Middle, Bottom)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
